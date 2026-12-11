@@ -11,6 +11,7 @@
     <modules>
         <module>lab-1</module>
         <module>lab-2</module>
+        <module>lab-3</module>
     </modules>
     <properties>
         <maven.compiler.release>25</maven.compiler.release>
@@ -20,10 +21,19 @@
         <postgresql.version>42.7.14</postgresql.version>
         <hikaricp.version>7.1.0</hikaricp.version>
         <flyway.version>13.13.0</flyway.version>
+        <spring.dependencies.version>4.1.2</spring.dependencies.version>
+        <spring.boot.plugin.version>4.1.2</spring.boot.plugin.version>
     </properties>
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-dependencies</artifactId>
+                <version>${spring.dependencies.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
             <dependency>
                 <groupId>org.junit.jupiter</groupId>
                 <artifactId>junit-jupiter</artifactId>
