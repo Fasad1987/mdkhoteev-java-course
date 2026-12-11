@@ -8,14 +8,14 @@ import ru.mdkhoteev.repository.HotelRepository;
 import java.util.List;
 
 @Service
-public class HotelServiceImpl implements HotelService {
+public class ImplHotelService implements HotelService {
 
     private static final int MIN_STARS = 1;
     private static final int MAX_STARS = 5;
 
     private final HotelRepository hotelRepository;
 
-    public HotelServiceImpl(HotelRepository hotelRepository) {
+    public ImplHotelService(HotelRepository hotelRepository) {
         this.hotelRepository = hotelRepository;
     }
 

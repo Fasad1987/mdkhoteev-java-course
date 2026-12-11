@@ -19,7 +19,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 @ExtendWith(MockitoExtension.class)
-class HotelServiceImplTest {
+class ImplHotelServiceTest {
 
     private static final int HOTEL_ID = 1;
     private static final String HOTEL_NAME = "Astoria";
@@ -30,7 +30,7 @@ class HotelServiceImplTest {
     private HotelRepository hotelRepository;
 
     @InjectMocks
-    private HotelServiceImpl hotelService;
+    private ImplHotelService hotelService;
 
     @Test
     void saveReturnsIdFromRepository() {
