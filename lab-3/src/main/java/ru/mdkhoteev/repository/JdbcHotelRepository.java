@@ -1,6 +1,7 @@
 package ru.mdkhoteev.repository;
 
 
+import org.springframework.stereotype.Repository;
 import ru.mdkhoteev.entity.HotelEntity;
 import ru.mdkhoteev.exception.RepositoryException;
 
@@ -11,6 +12,7 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
+@Repository
 public class JdbcHotelRepository implements HotelRepository {
 
     private final ConnectionFactory connectionFactory;
