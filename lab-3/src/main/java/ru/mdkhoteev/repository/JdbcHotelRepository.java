@@ -31,7 +31,9 @@ public class JdbcHotelRepository implements HotelRepository {
             ps.setString(1, entity.getName());
             ps.setInt(2, entity.getStars());
             try (ResultSet rs = ps.executeQuery()) {
-                rs.next();
+                if (!rs.next()) {
+                    throw new RepositoryException("Не удалось получить id сохранённого отеля: " + entity);
+                }
                 return rs.getInt(1);
             }
         } catch (SQLException e) {
