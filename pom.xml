@@ -15,6 +15,7 @@
     </modules>
     <properties>
         <maven.compiler.release>25</maven.compiler.release>
+        <maven.compiler.parameters>true</maven.compiler.parameters>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.assembly.plugin.version>3.8.0</maven.assembly.plugin.version>
         <junit.version>6.1.0</junit.version>
